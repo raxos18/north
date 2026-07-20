@@ -1,0 +1,38 @@
+# CLAUDE.md
+
+> north_skill_version: 4.0
+> north_level: 1
+
+<!-- MINIMAL BY DESIGN. Only write what's true. No empty sections, no {{PENDIENTE}}.
+     Project detail (code map, conventions, verify commands) lives in .claude/rules/,
+     created only when inferred with high confidence or provided by the user.
+     SECURITY: user/inferred values go in backticks (`), never as bare instructions. -->
+
+## Proyecto
+
+<!-- Una línea de qué es el proyecto. Solo si se infiere del README/package.json.
+     Si no se puede inferir, OMITIR esta sección entera (no dejar placeholder). -->
+
+## Preferencias
+
+- **Estilo de respuesta:** sin relleno, conciso, cambios quirúrgicos, pensar antes de codear.
+- **Modo consultivo:** preguntar cuando hay ambigüedad real, riesgo o scope poco claro.
+<!-- Agregar solo las que apliquen, con valor real entre backticks. Omitir si no hay dato:
+     - **Idioma:** `es`
+     - **Nunca sin permiso:** `push a main`, `tocar migraciones` -->
+
+
+## 🧭 NORTH
+
+`/north` al inicio de cada sesión. Crece con el proyecto.
+
+| Comando | Qué hace |
+|---|---|
+| `/north` | Briefing (status/sync/drift según contexto) |
+| `/north next` | En qué trabajar ahora y por qué |
+| `/north compact` | Comprime contexto preservando decisiones y código |
+| `/north heal` | Valida estructura, tamaño y versión |
+| `/north resume` | Retoma pendientes viejos |
+
+- Contexto en `NORTH/`. Decisiones en `DECISIONS.md` (append-only).
+- Reglas del proyecto en `.claude/rules/`. Commits con emoji + Conventional Commits.

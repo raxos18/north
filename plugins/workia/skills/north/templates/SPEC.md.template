@@ -1,0 +1,114 @@
+# SPECNNN: <nombre del feature/módulo>
+
+- **ID:** SPECNNN
+- **Estado:** 🟡 Draft | 🟢 Implementando | ✅ Completo | 📦 Archivado
+- **Fecha creación:** YYYY-MM-DD
+- **Última actualización:** YYYY-MM-DD
+- **ADRs relacionados:** ADR-NNN, ADR-NNN
+- **ADRs extraídos de este SPEC:** ADR-NNN, ADR-NNN (se crean al pedir implementar)
+- **Viability origen:** `VIABILITY/_approved/YYYY-MM-DD-<slug>.md` (si aplica)
+
+---
+
+## 🎯 Objetivo
+
+¿Qué hace este feature? ¿Qué problema resuelve?
+
+-
+
+## 🚫 Non-goals (qué NO hace este feature)
+
+Acota el alcance explícitamente. Lo que queda fuera de esta versión. Esto es lo que
+evita que la implementación crezca de más — un agente sin límites construye de más.
+
+- No <cosa fuera de alcance> en esta versión.
+- No <otra cosa> — se considera aparte / más adelante.
+
+## 👤 User stories
+
+- Como <rol>, quiero <acción> para <beneficio>.
+- Como <rol>, quiero <acción> para <beneficio>.
+
+## 📐 Contratos
+
+### API endpoints (si aplica)
+
+| Método | Ruta | Propósito | Request | Response |
+|---|---|---|---|---|
+| `POST` | `/api/...` | | | |
+
+### Modelos de datos
+
+```
+<schema / tipos / DTOs>
+```
+
+### Eventos / mensajes (si aplica)
+
+- <evento>: cuándo se emite, payload, consumidores.
+
+## 🔄 Flujos principales
+
+### Flujo 1: {{PENDIENTE — nombre}}
+
+1. <paso>
+2. <paso>
+3. <paso>
+
+### Flujo 2: {{PENDIENTE — nombre}}
+
+1. <paso>
+
+## ⚠️ Edge cases y manejo de errores
+
+- <caso>: <cómo se maneja>
+- <caso>: <cómo se maneja>
+
+## 🏗️ Decisiones arquitectónicas implícitas
+
+Decisiones contenidas en este SPEC que deben formalizarse como ADRs antes de implementar.
+Claude identifica estas al leer el SPEC y las propone como ADRs cuando el usuario pide implementar.
+
+<!-- Ejemplos de lo que Claude debe buscar:
+- Elección de patrón (sync vs async, REST vs GraphQL, polling vs webhooks)
+- Elección de librería o servicio (ej: "usa BullMQ para colas")
+- Diseño de data model (ej: "campo JSON flexible vs tablas normalizadas")
+- Estrategia de manejo de errores (ej: "retry 3 veces con backoff")
+- Decisión de API contract (ej: "paginación cursor-based")
+- Trade-offs explícitos o implícitos (ej: "consistencia eventual por performance")
+-->
+
+- <decisión implícita identificada> → ¿ADR completo o decisión menor?
+
+<!-- OPCIONAL — incluir solo si aplica al feature. Si no aplica, OMITIR la sección entera.
+     No dejar secciones vacías (eso es "spec theater"). -->
+
+## 📡 Observabilidad (opcional)
+
+Guía: ¿cómo sabremos en producción que esto funciona o falla? Incluir solo si el feature
+corre en prod y necesita ser observable.
+
+- **Logs:** <qué eventos se loggean, sin datos sensibles>
+- **Métricas:** <qué se mide — latencia, tasa de error, throughput>
+- **Alertas:** <qué condición dispara una alerta>
+
+## 🚀 Rollout y migración (opcional)
+
+Guía: ¿cómo se despliega esto de forma segura? Incluir solo si hay breaking changes,
+migración de datos, o riesgo en el despliegue.
+
+- **Breaking changes:** <cuáles, a quién afectan>
+- **Migración de datos:** <backfill, lazy, ventana de mantenimiento>
+- **Compatibilidad:** <expand/contract, feature flag>
+- **Rollback:** <cómo se revierte si algo sale mal>
+
+## 🧪 Criterios de aceptación
+
+- [ ] <criterio verificable>
+- [ ] <criterio verificable>
+- [ ] Tests cubren los flujos principales.
+- [ ] ADRs extraídos y registrados antes de implementar.
+
+## 🔗 Referencias (si aplica)
+
+- <links a diseño, tickets, discusiones>

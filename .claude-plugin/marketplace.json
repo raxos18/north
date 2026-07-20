@@ -1,0 +1,35 @@
+{
+  "name": "north",
+  "owner": {
+    "name": "Raxos"
+  },
+  "metadata": {
+    "description": "NORTH — methodology plugin: living memory, consultative partner and token-aware context for long-lived Claude Code projects.",
+    "version": "4.0.0"
+  },
+  "plugins": [
+    {
+      "name": "workia",
+      "source": "./plugins/workia",
+      "description": "NORTH skill: methodology for executing long-lived projects with Claude Code — context, decisions, backlog, specs, viability, hooks.",
+      "version": "4.0.0",
+      "author": {
+        "name": "Raxos"
+      },
+      "category": "development",
+      "tags": [
+        "claude-code",
+        "methodology",
+        "project-memory",
+        "adr",
+        "decisions",
+        "backlog",
+        "specs",
+        "viability",
+        "consultative",
+        "token-economy",
+        "hooks"
+      ]
+    }
+  ]
+}

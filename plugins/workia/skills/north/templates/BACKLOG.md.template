@@ -1,0 +1,21 @@
+# Backlog
+
+## 🔴 Critical
+
+<!-- Items urgentes. Formato: - [YYYY-MM-DD] <item>. <contexto>. -->
+
+## 🟡 Debt
+
+<!-- Funciona pero está mal hecho o es frágil -->
+
+## 🟢 TODOs
+
+<!-- Tareas concretas pendientes -->
+
+## 🕳️ Context pending
+
+<!-- Preguntas sin responder del Bootstrap, agrupadas por tema -->
+
+## 📦 Archived
+
+<!-- Items descartados con fecha + razón. Nunca se borran. -->

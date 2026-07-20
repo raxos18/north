@@ -1,0 +1,12 @@
+# Decisions
+
+## Minor
+
+<!-- Decisiones pequeñas, una línea cada una -->
+<!-- Formato: - YYYY-MM-DD: <decisión>. Razón: <por qué>. -->
+
+## ADRs
+
+<!-- Decisiones arquitectónicas importantes. Formato completo.
+     IDs secuenciales: ADR-001, ADR-002...
+     Nunca se edita una entrada pasada — se supera con una nueva. -->

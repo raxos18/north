@@ -1,0 +1,19 @@
+{
+  "name": "workia",
+  "version": "4.0.0",
+  "description": "NORTH skill: methodology for executing long-lived software projects with Claude Code. Living project memory, consultative thinking partner, and token-aware context (CLAUDE.md + NORTH/ tree with CONTEXT, DECISIONS, BACKLOG, SPECS, VIABILITY).",
+  "author": { "name": "Raxos" },
+  "keywords": [
+    "claude-code",
+    "methodology",
+    "project-memory",
+    "adr",
+    "decisions",
+    "backlog",
+    "specs",
+    "viability",
+    "consultative",
+    "token-economy",
+    "hooks"
+  ]
+}

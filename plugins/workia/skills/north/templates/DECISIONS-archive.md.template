@@ -1,0 +1,12 @@
+# DECISIONS — Archive
+
+> Archived ADRs. **Not read each session.** Claude reads this only when the user
+> asks about a specific archived decision.
+>
+> Active decisions live in `DECISIONS.md`. When that file exceeds 400 lines,
+> `/north heal` moves the oldest (or superseded) ADRs here and leaves a one-line
+> index entry in DECISIONS.md.
+
+---
+
+<!-- Archived ADRs appended below, full format preserved. Append-only. -->

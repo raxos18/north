@@ -1,0 +1,46 @@
+{
+  "name": "north",
+  "interface": {
+    "displayName": "NORTH — methodology for Claude Code projects"
+  },
+  "plugins": [
+    {
+      "name": "workia",
+      "version": "4.0.0",
+      "source": {
+        "source": "local",
+        "path": "./plugins/workia"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "description": "NORTH skill: living project memory and consultative thinking partner for long-lived Claude Code projects. Tracks decisions, backlog, specs and viability; installs optional context-trim and pre-push hooks; runs /north briefing, next, sync, heal, resume, compact, init.",
+      "author": {
+        "name": "Raxos"
+      },
+      "repository": "https://github.com/raxos18/north",
+      "category": "development",
+      "keywords": [
+        "claude-code",
+        "methodology",
+        "project-memory",
+        "adr",
+        "decisions",
+        "backlog",
+        "specs",
+        "viability",
+        "consultative",
+        "token-economy",
+        "hooks"
+      ],
+      "defaultPrompt": [
+        "Inicializa NORTH en este proyecto con /north init",
+        "Dame el briefing del proyecto con /north",
+        "Recomiéndame el siguiente paso con /north next",
+        "Compárcame el contexto preservando decisiones con /north compact",
+        "Valida estructura, tamaño de archivos, hooks y versión con /north heal"
+      ]
+    }
+  ]
+}

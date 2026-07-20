@@ -1,0 +1,70 @@
+# Viabilidad: <título corto>
+
+- **Fecha:** YYYY-MM-DD
+- **Estado:** 🟡 En análisis | ✅ Aprobado | ❌ Rechazado | ⏸️ Diferido
+
+---
+
+## 💡 Propuesta
+
+<1-2 líneas sobre qué se quiere hacer>
+
+## 🤔 Motivación
+
+¿Por qué ahora? ¿Qué problema resuelve o qué oportunidad captura?
+
+-
+
+## 🔧 Impacto técnico
+
+<!-- Preguntas guía (de la biblioteca de preguntas). Respóndelas; no las dejes literales. -->
+<!-- ¿Qué módulos toca? ¿Quién más lee/escribe lo que vamos a cambiar?
+     ¿Este servicio/dato es fuente de verdad o cache? ¿Acoplamiento oculto? -->
+
+- **Módulos afectados:** <qué partes del sistema cambian>
+- **Dependencias nuevas:** <librerías, servicios, APIs — y qué pasa si caen>
+- **Cambios en datos:** <schema, migraciones, backfills; ¿reversible?>
+- **Compatibilidad hacia atrás:** <breaking change? expand/contract? feature flag?>
+- **Observabilidad:** <cómo sabremos en prod si esto funciona o falla>
+
+## ⚠️ Riesgos
+
+<!-- Guía: ¿qué es lo que puede salir mal? ¿Qué pasa si el componente nuevo falla
+     a mitad de operación? ¿Hay un punto sin retorno? ¿Qué es difícil de revertir? -->
+
+- <riesgo>: <probabilidad / impacto / mitigación>
+
+## 📊 Impacto en scope
+
+<!-- NORTH no estima en horas/días (no story points). Razona en términos de alcance. -->
+
+- **¿Afecta el sprint actual?** <sí/no, cómo>
+- **¿Cambia el objetivo del proyecto?** <sí/no>
+- **¿Se puede hacer incremental o es todo-o-nada?** <responder>
+
+## 🔀 Alternativas evaluadas
+
+<!-- Guía (la pregunta clave de la biblioteca): para cada alternativa, ¿qué decisión
+     implícita estamos tomando? ¿Por qué pierde cada una? Incluir siempre "no hacer nada". -->
+
+| Alternativa | Pros | Contras | Por qué (no) se elige |
+|---|---|---|---|
+| Opción A | | | |
+| Opción B | | | |
+| No hacer nada | | | |
+
+## ✅ Recomendación
+
+<Recomendación con razonamiento — qué opción y por qué. Marca cuál recomiendas.>
+
+## 🎯 Decisión
+
+<Se llena al final, cuando el usuario decide>
+
+- **Decisión:** <aprobar / rechazar / diferir>
+- **Fecha:** YYYY-MM-DD
+- **Razón:** <por qué se decidió así>
+- **Próximos pasos:**
+  - [ ] Crear `SPECS/SPECNNN-<feature>.md` (si aprobado)
+  - [ ] Agregar a `CONTEXT.md` (Now o Next) como prioridad
+  - [ ] Mover este archivo a `_approved/` o `_rejected/`
