@@ -59,4 +59,10 @@ La guía completa de uso —comandos, niveles progresivos, contexto, hooks, plan
 
 ---
 
+## Licencia
+
+NORTH está licenciado bajo [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE.md). Puedes compartir, modificar y usar comercialmente, siempre con atribución.
+
+---
+
 *NORTH · marketplace + skill para ejecutar proyectos con Claude Code.*

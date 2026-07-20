@@ -1,0 +1,22 @@
+# CODEOWNERS — quién revisa qué
+#
+# Formato: <patrón> <@usuario-o-equipo>
+# El último match gana. Comentarios empiezan con #.
+
+# Default: el maintainer del repo revisa todo.
+/ @raxos18
+
+# Cambios a los manifests del marketplace requieren revisión del owner.
+/.claude-plugin/ @raxos18
+/.agents/ @raxos18
+
+# Cambios al plugin entregable.
+/plugins/workia/ @raxos18
+
+# Cambios al skill NORTH requieren revisión cuidadosa — afectan el comportamiento
+# de la IA en proyectos de usuarios.
+/plugins/workia/skills/north/SKILL.md @raxos18
+/plugins/workia/skills/north/references/ @raxos18
+
+# Hooks ejecutan Bash — requieren revisión obligatoria.
+/plugins/workia/skills/north/assets/ @raxos18

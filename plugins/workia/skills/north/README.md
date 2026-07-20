@@ -151,6 +151,10 @@ Formato de ADR en `references/adr-format.md`.
 - `templates/` — punto de partida para cada artefacto NORTH.
 - `assets/hooks/` y `assets/git-hooks/` — hooks listos para instalar.
 
+## Licencia
+
+NORTH está licenciado bajo [Creative Commons Attribution 4.0 International (CC BY 4.0)](../../../../LICENSE.md). Puedes compartir, modificar y usar comercialmente, siempre con atribución.
+
 ---
 
 *NORTH · metodología para ejecutar proyectos con Claude Code.*
