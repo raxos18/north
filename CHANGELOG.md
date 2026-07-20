@@ -44,5 +44,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - `README.md` (raíz) y `plugins/workia/skills/north/README.md` separados por responsabilidad: el primero es del marketplace/proyecto, el segundo es del skill/plugin. Menciones de la licencia añadidas en ambos, en `docs/README.md`, en `docs/reference/tech-stack.md`, en `docs/explanation/how-it-was-built.md` y en `docs/decisions/0001-plugin-layout.md`.
 
+## [4.1.1] - 2026-07-20
+
+### Changed
+- `README.md` (raíz): sección **Instalación** dividida en dos subsecciones — *Claude Code* (los tres comandos existentes: `marketplace add`, `update`, `install`) y *Codex* (dos comandos nuevos: `codex plugin marketplace add git@github.com:raxos18/north.git` y `codex plugin add workia@north`).
+
+[4.1.1]: https://github.com/raxos18/north/releases/tag/v4.1.1
 [4.1.0]: https://github.com/raxos18/north/releases/tag/v4.1.0
 [4.0.0]: https://github.com/raxos18/north/releases/tag/v4.0.0

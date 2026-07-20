@@ -6,6 +6,8 @@ Este repositorio aloja el marketplace **`raxos18/north`** y su plugin **`workia`
 
 ## Instalación
 
+### Claude Code
+
 ```bash
 # Agrega el marketplace (una sola vez)
 claude plugin marketplace add raxos18/north
@@ -15,6 +17,16 @@ claude plugin marketplace update north
 
 # Instala el plugin workia@north
 claude plugin install workia@north
+```
+
+### Codex
+
+```bash
+# Agrega el marketplace desde el repo (una sola vez)
+codex plugin marketplace add git@github.com:raxos18/north.git
+
+# Instala el plugin workia@north
+codex plugin add workia@north
 ```
 
 Después de instalar, abre una sesión en tu proyecto y escribe `/north`. Claude escanea el proyecto, infiere el stack y te pregunta el objetivo del sprint.
